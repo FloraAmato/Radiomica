@@ -1,4 +1,4 @@
-# Corso di  Radiomica per Studenti di RADIOMICA (U4196)	MEDICINA E CHIRURGIA (P63)	- Corso generico	U4193 - DIAGNOSTICA PER IMMAGINI
+# Corso di RADIOMICA (U4196) - 	MEDICINA E CHIRURGIA (P63)	- Corso generico	U4193 - DIAGNOSTICA PER IMMAGINI
 
 **Materiale didattico per l'analisi radiomica**
 
