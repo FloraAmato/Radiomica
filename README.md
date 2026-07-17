@@ -1,15 +1,15 @@
-# Tutorial PyRadiomics per Studenti di Medicina
+# Corso di  Radiomica per Studenti di RADIOMICA (U4196)	MEDICINA E CHIRURGIA (P63)	- Corso generico	U4193 - DIAGNOSTICA PER IMMAGINI
 
-**Materiale didattico completo per imparare l'analisi radiomica con PyRadiomics**
+**Materiale didattico per l'analisi radiomica**
 
 ---
 
 ## 📚 Indice
 
 1. [Introduzione](#introduzione)
-2. [Cosa Contiene Questo Repository](#contenuti)
+2. [Cosa Contiene Questo Sito](#contenuti)
 3. [Prerequisiti](#prerequisiti)
-4. [Installazione](#installazione)
+4. [Lo strumento PyRadiomics: Come si Installa](#installazione)
 5. [Come Usare i Notebook](#notebook)
 6. [Come Usare gli Script Python](#script)
 7. [Struttura del Repository](#struttura)
@@ -38,7 +38,7 @@ La **radiomica** è una tecnica che estrae un grande numero di caratteristiche q
 
 ---
 
-## 📦 Cosa Contiene Questo Repository {#contenuti}
+## 📦 Cosa Contiene Questo Sito {#contenuti}
 
 ### 📓 Notebook Jupyter (per Google Colab o Jupyter)
 
@@ -122,7 +122,7 @@ La **radiomica** è una tecnica che estrae un grande numero di caratteristiche q
 
 ---
 
-## 🚀 Installazione {#installazione}
+## 🚀 Lo strumento PyRadiomics: Come si Installa {#installazione}
 
 ### Opzione A: Google Colab (NESSUNA INSTALLAZIONE)
 
